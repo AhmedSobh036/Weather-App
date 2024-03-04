@@ -1,0 +1,10 @@
+@media (width <= 650px) {
+    #top-section, #bottom-section, #nav-section, form{
+        flex-direction: column;
+    }
+
+    #main-section{
+        flex-direction: column;
+    }
+
+}
